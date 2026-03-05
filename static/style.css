@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+    background: #f4f6f9;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1f2937;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.sidebar a:hover {
+    color: #00c6ff;
+}
+
+.main {
+    flex: 1;
+    padding: 40px;
+}
+
+textarea {
+    width: 400px;
+    height: 120px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 20px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.Cyberbullying {
+    background: #ff4b5c;
+    color: white;
+}
+
+.Normal {
+    background: #28a745;
+    color: white;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.red { border-left: 5px solid #ff4b5c; }
+.green { border-left: 5px solid #28a745; }
